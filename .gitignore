@@ -1,0 +1,24 @@
+# Build artifacts
+native/build/
+*.o
+*.obj
+*.dll
+*.dylib
+*.so.debug
+Makefile
+mkmf.log
+ext/rbconfig.h
+*.tmp
+
+# Ruby
+*.gem
+/.bundle/
+/vendor/bundle/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
