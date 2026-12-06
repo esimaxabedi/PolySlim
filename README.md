@@ -6,6 +6,17 @@ for fast Quadric Error Metric (QEM) simplification, with a Ruby UI and an HTML d
 
 > ⚠️ This repository contains source code under development. It is currently private.
 
+## Similar to Skimp
+
+PolySlim is similar in purpose and workflow to **Skimp**, the popular paid polygon-reduction
+plugin for SketchUp by mind.sight.studios. Both tools let you lower the face/triangle count of
+SketchUp geometry while keeping the overall shape — useful for optimizing heavy models, imports,
+and 3D-print/real-time/VR scenes.
+
+PolySlim is an **independent project** and is not affiliated with, sponsored, or endorsed by
+Skimp or mind.sight.studios. "Skimp" is a trademark of its respective owner and is mentioned here
+only for comparison.
+
 ## Features
 
 - **QEM-based decimation** — target a specific reduction ratio or triangle count.
