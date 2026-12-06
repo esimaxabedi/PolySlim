@@ -1,17 +1,18 @@
 # PolySlim
 
-Polygon reduction (decimation) plugin for **SketchUp**. PolySlim reduces the triangle/face
-count of SketchUp entities while preserving the overall shape, using a native C++ extension
-for fast Quadric Error Metric (QEM) simplification, with a Ruby UI and an HTML dialog.
+**Free** polygon reduction (decimation) plugin for **SketchUp**. PolySlim reduces the
+triangle/face count of SketchUp entities while preserving the overall shape, using a native C++
+extension for fast Quadric Error Metric (QEM) simplification, with a Ruby UI and an HTML dialog.
 
 > ⚠️ This repository contains source code under development. It is currently private.
 
-## Similar to Skimp
+## A free alternative to Skimp
 
-PolySlim is similar in purpose and workflow to **Skimp**, the popular paid polygon-reduction
-plugin for SketchUp by mind.sight.studios. Both tools let you lower the face/triangle count of
-SketchUp geometry while keeping the overall shape — useful for optimizing heavy models, imports,
-and 3D-print/real-time/VR scenes.
+PolySlim is **free** and works similarly — in purpose and workflow — to **Skimp**, the popular
+**paid** polygon-reduction plugin for SketchUp by mind.sight.studios. Both tools let you lower the
+face/triangle count of SketchUp geometry while keeping the overall shape, which is useful for
+optimizing heavy models, imports, and 3D-print/real-time/VR scenes. If you have used Skimp, you
+already know the idea; PolySlim brings the same kind of fast decimation to SketchUp at no cost.
 
 PolySlim is an **independent project** and is not affiliated with, sponsored, or endorsed by
 Skimp or mind.sight.studios. "Skimp" is a trademark of its respective owner and is mentioned here
