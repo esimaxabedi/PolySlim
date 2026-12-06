@@ -4,7 +4,16 @@
 triangle/face count of SketchUp entities while preserving the overall shape, using a native C++
 extension for fast Quadric Error Metric (QEM) simplification, with a Ruby UI and an HTML dialog.
 
-> ⚠️ This repository contains source code under development. It is currently private.
+## Download
+
+Grab the latest installable build (`.rbz`) from the releases page:
+
+- **Latest release (v2.1.6):** [PolySlim-2.1.6.rbz](https://github.com/esimaxabedi/PolySlim/releases/download/v2.1.6/PolySlim-2.1.6.rbz)
+- **All releases:** https://github.com/esimaxabedi/PolySlim/releases
+
+To install: SketchUp → **Window → Extension Manager → Install Extension**, then select the `.rbz` file.
+
+> PolySlim is under active development; new versions are published as tagged releases.
 
 ## A free alternative to Skimp
 
